@@ -1,0 +1,46 @@
+{
+  "colorGroups": [
+    {
+      "query": "tag:#npc",
+      "color": {
+        "a": 1,
+        "rgb": 15277667
+      }
+    },
+    {
+      "query": "tag:#regiao",
+      "color": {
+        "a": 1,
+        "rgb": 5431473
+      }
+    },
+    {
+      "query": "tag:#cena",
+      "color": {
+        "a": 1,
+        "rgb": 6732650
+      }
+    },
+    {
+      "query": "tag:#jogador",
+      "color": {
+        "a": 1,
+        "rgb": 16761095
+      }
+    },
+    {
+      "query": "tag:#ameaca",
+      "color": {
+        "a": 1,
+        "rgb": 9109643
+      }
+    },
+    {
+      "query": "tag:#desafio",
+      "color": {
+        "a": 1,
+        "rgb": 16733986
+      }
+    }
+  ]
+}
