@@ -19,6 +19,9 @@ A feira de trocas do Refúgio: aqui se troca milho por botas, conserto de rádio
 - [[Maxine Rossi Roxane]] e [[Família Rossi|Giulia Rossi]]
 - Feirantes, consertadores e divulgadores
 - [[Família Rossi|Enzo Rossi]] trabalhava aqui como divulgador
+- [[Dona Cidinha]], da barraca de pão e chá: sabe toda a fofoca da feira
+- [[Nonato do Rádio]], consertador de rádios e contrabandista de peças
+- [[Valdir Côrtes]], chefe dos divulgadores
 
 ## O que esconde
 > [!danger]- Segredo (só mestre)
@@ -26,6 +29,8 @@ A feira de trocas do Refúgio: aqui se troca milho por botas, conserto de rádio
 
 ## Pistas aqui
 - Fofoca de feirantes sobre sumiços de forasteiros (conclusão 1)
+- [[Valdir Côrtes]]: caderninho de recém-chegados riscados com "D" (conclusões 1, 3)
+- [[Nonato do Rádio]]: o chiado dos rádios fica mais forte perto do centro (conclusão 2)
 - Peças e rádios para a [[Família Summers|gambiarra]] de [[Scott Summers]]
 
 ## Aparece em

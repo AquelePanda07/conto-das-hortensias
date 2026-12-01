@@ -18,7 +18,9 @@ O bairro dos líderes políticos. No meio dele fica a **Casa do Conselho**, um c
 ## Quem está aqui
 - [[Augusto Brandão]] e o Conselho
 - [[Helena Brandão]]
-- Escrivães e a Guarda de elite
+- [[Escrivão Otávio]], que passa a limpo o Livro do Dízimo
+- [[Dona Benedita]], cozinheira da Casa do Conselho (a porta da cozinha)
+- [[Tenente Ivo Castanho]], da Guarda de elite
 
 ## O que esconde
 > [!danger]- Segredo (só mestre)
@@ -26,6 +28,8 @@ O bairro dos líderes políticos. No meio dele fica a **Casa do Conselho**, um c
 
 ## Pistas aqui
 - [[Handout 2 - Página do Livro do Dízimo]] (conclusão 3)
+- A cópia secreta do livro, com o [[Escrivão Otávio]] (conclusão 3)
+- [[Dona Benedita]]: o Conselho janta farto na Noite do Dízimo; o sobrinho dela foi "exilado" (conclusões 1, 3)
 
 ## Aparece em
 - [[Cena 2 - Investigação]] → [[D2 - Invadir a Casa do Conselho]]
