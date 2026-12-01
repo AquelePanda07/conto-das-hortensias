@@ -17,15 +17,18 @@ As crianças da Vila não brincam com "os de baixo". Os adultos cumprimentam a t
 
 ## Quem está aqui
 - [[Helena Brandão]] estuda e circula por aqui
-- A professora (mãe do Caio, dos [[Personagens prontos]])
+- [[Professora Clarice]], mãe do Caio (dos [[Personagens prontos]])
+- [[Seu Lauro]], curandeiro e boticário
+- [[Dona Leonor Vasques]], a vizinha que vigia da janela, e o neto Pedrinho
 - Famílias de artesãos
 
 ## O que esconde
 > [!danger]- Segredo (só mestre)
-> Famílias que sabem, ou desconfiam, e se calam. A professora manda apagar os desenhos de flor das crianças e chora escondida.
+> Famílias que sabem, ou desconfiam, e se calam. A [[Professora Clarice|professora]] manda apagar os desenhos de flor das crianças e chora escondida.
 
 ## Pistas aqui
 - Escola: [[Handout 4 - Desenho da escola]] (conclusão 2)
+- [[Seu Lauro]]: os "exames de exílio" dos condenados (conclusão 3); cal virgem para latrinas (conclusão 4)
 - [[Helena Brandão]]: Mateus sumiu depois de reclamar da ração (conclusões 1, 3)
 
 ## Aparece em
