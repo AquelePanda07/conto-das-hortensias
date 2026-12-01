@@ -14,7 +14,12 @@ relogio: 0
 - [ ] [[Handouts]] prontos
 
 ## Relógio da Raiz
-- [ ] 1 · [ ] 2 · [ ] 3 · [ ] 4 · [ ] 5 · [ ] 6
+- [ ] 1 · 
+- [ ] 2 ·
+- [ ] 3 · 
+- [ ] 4 · 
+- [ ] 5 · 
+- [ ] 6
 
 ## O clubinho
 (copie aqui o que os jogadores disseram na [[Cena 0 - Abertura]])

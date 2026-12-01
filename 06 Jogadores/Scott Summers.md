@@ -8,27 +8,27 @@ ocupacao: "Aprendiz na oficina de Seu Joaquim"
 
 ![[scott.jpg|300]]
 
-| | |
-| --- | --- |
-| **Família** | [[Família Summers]] |
-| **Medo** | Perder todos os componentes que coletou |
-| **Objetivo** | Registrar momentos da família e dos amigos |
+|              |                                                         |
+| ------------ | ------------------------------------------------------- |
+| **Família**  | [[Família Summers]]                                     |
+| **Medo**     | Perder todos os componentes que coletou                 |
+| **Objetivo** | Registrar momentos da família e dos amigos              |
 | **Gosta de** | Estar sempre mexendo em alguma coisa, e se suja de óleo |
-| **Hobby** | Bonequinhos de madeira bem simples |
+| **Hobby**    | Bonequinhos de madeira bem simples                      |
 
 ## Ficha
 **Bairro:** [[Várzea]] (sugestão) · **Ocupação:** aprendiz na oficina de [[Seu Joaquim]] · **Geração:** pós-Colapso
 **Evento marcante:** achou nas ruínas uma câmera antiga e passou meses consertando.
 **Propósitos:** registrar momentos da família e dos amigos; (sugestão) provar que a tecnologia do velho mundo ainda serve.
 
-| Instinto | | Conhecimento | | Prática | |
-| --- | --- | --- | --- | --- | --- |
-| Influência | 1 | Biologia | 0 | Armas | 1 |
-| Percepção | 2 | Erudição | 0 | Atletismo | 0 |
-| Potência | 1 | Engenharia | 2 | Expressão | 0 |
-| Reação | 1 | Geografia | 1 | Furtividade | 0 |
-| Resolução | 2 | Medicina | 0 | Manufaturas | 2 |
-| Sagacidade | 2 | Segurança | 0 | Sobrevivência | 1 |
+| Instinto   |     | Conhecimento |     | Prática       |     |
+| ---------- | --- | ------------ | --- | ------------- | --- |
+| Influência | 1   | Biologia     | 0   | Armas         | 1   |
+| Percepção  | 2   | Erudição     | 0   | Atletismo     | 0   |
+| Potência   | 1   | Engenharia   | 2   | Expressão     | 0   |
+| Reação     | 1   | Geografia    | 1   | Furtividade   | 0   |
+| Resolução  | 2   | Medicina     | 0   | Manufaturas   | 2   |
+| Sagacidade | 2   | Segurança    | 0   | Sobrevivência | 1   |
 
 - **Saúde:** 4 por nível · **Determinação:** 9 · **Assimilação:** 1
 - **Características:** Sono leve; Disciplinado; Gambiarra; Saque rápido.

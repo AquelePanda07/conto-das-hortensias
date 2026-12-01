@@ -29,7 +29,7 @@ Quatro crianças descobrem que os desaparecimentos do Refúgio São Miguel são 
 - **Turma dos jogadores:** [[Alkis Praryti]] · [[Scott Summers]] · [[Luma]] · [[Maxine Rossi Roxane]]
 - **O amigo que some:** [[Davi]]
 - **NPCs:** veja a pasta `04 NPCs` ou a [[Lista de NPCs]]
-- **Reserva:** [[Personagens prontos]]
+- **Reserva:** [[z Personagens prontos]]
 
 ## 👁️ Ameaças
 [[Senhora das Hortênsias]] · [[Brotos]] · [[Assimilados de fora]]

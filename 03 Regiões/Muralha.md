@@ -17,7 +17,7 @@ Por dentro, ao pé do muro, há uma faixa de hortênsias azuis plantadas "para a
 
 ## Quem está aqui
 - A Guarda, comandada pela [[Capitã Rosa Vasconcelos]]
-- Muralheiros da [[Várzea]] (como o Bento, dos [[Personagens prontos]])
+- Muralheiros da [[Várzea]] (como o Bento, dos [[z Personagens prontos]])
 - Andarilhos recém-chegados, esperando no portão
 
 ## O que esconde

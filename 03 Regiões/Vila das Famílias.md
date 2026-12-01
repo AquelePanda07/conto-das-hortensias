@@ -17,7 +17,7 @@ As crianças da Vila não brincam com "os de baixo". Os adultos cumprimentam a t
 
 ## Quem está aqui
 - [[Helena Brandão]] estuda e circula por aqui
-- A professora (mãe do Caio, dos [[Personagens prontos]])
+- A professora (mãe do Caio, dos [[z Personagens prontos]])
 - Famílias de artesãos
 
 ## O que esconde
