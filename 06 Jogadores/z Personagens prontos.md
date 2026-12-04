@@ -34,7 +34,7 @@ Cinco crianças de 11 a 13 anos, cada uma com uma ligação com um NPC e uma per
 - **Pergunta:** "Do que você tem medo e nunca contou pra turma?"
 
 ## Caio, 11 anos
-- **Ocupação:** ajudante na escola, filho da professora da [[Vila das Famílias]]. **Evento:** viu a mãe apagar os desenhos de flor e chorar escondida.
+- **Ocupação:** ajudante na escola, filho da [[Professora Clarice|professora]] da [[Vila das Famílias]]. **Evento:** viu a mãe apagar os desenhos de flor e chorar escondida.
 - **Motivações:** ser aceito pela turma da Várzea; descobrir o que os adultos escondem.
 - **Instintos (+3):** Influência +2, Sagacidade +1. **C/P (7):** Erudição 3, Expressão 2, Biologia 2.
 - **Equipamento:** caderno, lupa, o passe de circulação da mãe ("emprestado"). **Ligação:** estuda com [[Helena Brandão]].

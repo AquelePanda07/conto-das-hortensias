@@ -19,6 +19,9 @@ Tudo é muito bonito, muito limpo e muito vigiado. À noite, as janelas apagam c
 - [[Madre Celina]]
 - [[Irmão Tobias]] e os acólitos
 - [[Luma]] e os pais, [[Seu Abílio e Dona Zuleica]]
+- [[Irmã Glória]], mestra dos acólitos e vigia do Mosteiro
+- [[Frei Anselmo]], o velho arquivista
+- [[Noviça Bia]], aprendiz da fé e ajudante da Madre
 
 ## O que esconde
 > [!danger]- Segredo (só mestre)
@@ -26,6 +29,8 @@ Tudo é muito bonito, muito limpo e muito vigiado. À noite, as janelas apagam c
 
 ## Pistas aqui
 - [[Irmão Tobias]]: gritos sob o piso, a chave do alçapão (conclusões 3, 4)
+- [[Frei Anselmo]]: as colheitas voltaram no mês do primeiro "exílio"; a porta "H-7" (conclusões 3, 4)
+- [[Noviça Bia]]: viu "santos dormindo dentro de flores" no fim da escada (conclusões 2, 4)
 - Os desenhos de [[Luma]] mostram as hortênsias do altar escurecendo perto de cada Noite do Dízimo (conclusão 2)
 
 ## Aparece em
