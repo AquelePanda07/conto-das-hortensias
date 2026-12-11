@@ -17,13 +17,9 @@ As crianças da Vila não brincam com "os de baixo". Os adultos cumprimentam a t
 
 ## Quem está aqui
 - [[Helena Brandão]] estuda e circula por aqui
-<<<<<<< HEAD
-- A professora (mãe do Caio, dos [[z Personagens prontos]])
-=======
-- [[Professora Clarice]], mãe do Caio (dos [[Personagens prontos]])
+- [[Professora Clarice]], mãe do Caio (dos [[z Personagens prontos]])
 - [[Seu Lauro]], curandeiro e boticário
 - [[Dona Leonor Vasques]], a vizinha que vigia da janela, e o neto Pedrinho
->>>>>>> origin/main
 - Famílias de artesãos
 
 ## O que esconde
