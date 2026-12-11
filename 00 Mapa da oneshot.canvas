@@ -1,7 +1,7 @@
 {
 	"nodes": [
 		{
-			"id": "g263",
+			"id": "g262",
 			"type": "group",
 			"label": "🎬 Parte 2: fluxo de cenas da oneshot",
 			"x": 0,
@@ -10,7 +10,7 @@
 			"height": 1816
 		},
 		{
-			"id": "g255",
+			"id": "g254",
 			"type": "group",
 			"label": "⏱ epílogo",
 			"x": 4240,
@@ -20,7 +20,7 @@
 			"color": "2"
 		},
 		{
-			"id": "g245",
+			"id": "g244",
 			"type": "group",
 			"label": "⏱ fim",
 			"x": 3740,
@@ -30,7 +30,7 @@
 			"color": "2"
 		},
 		{
-			"id": "g239",
+			"id": "g238",
 			"type": "group",
 			"label": "⏱ 30 a 40 min",
 			"x": 3240,
@@ -40,7 +40,7 @@
 			"color": "2"
 		},
 		{
-			"id": "g229",
+			"id": "g228",
 			"type": "group",
 			"label": "⏱ 30 a 40 min",
 			"x": 2740,
@@ -50,7 +50,7 @@
 			"color": "2"
 		},
 		{
-			"id": "g214",
+			"id": "g213",
 			"type": "group",
 			"label": "⏱ 20 min",
 			"x": 2240,
@@ -60,7 +60,7 @@
 			"color": "2"
 		},
 		{
-			"id": "g195",
+			"id": "g194",
 			"type": "group",
 			"label": "⏱ 80 a 90 min",
 			"x": 1040,
@@ -70,7 +70,7 @@
 			"color": "2"
 		},
 		{
-			"id": "g194",
+			"id": "g193",
 			"type": "group",
 			"label": "🛡️ Campos, muralha e depósitos",
 			"x": 1060,
@@ -79,7 +79,7 @@
 			"height": 436
 		},
 		{
-			"id": "g187",
+			"id": "g186",
 			"type": "group",
 			"label": "⛪ Mosteiro e centro",
 			"x": 1800,
@@ -88,7 +88,7 @@
 			"height": 568
 		},
 		{
-			"id": "g178",
+			"id": "g177",
 			"type": "group",
 			"label": "🏛️ Bairro do Conselho",
 			"x": 1430,
@@ -97,7 +97,7 @@
 			"height": 502
 		},
 		{
-			"id": "g170",
+			"id": "g169",
 			"type": "group",
 			"label": "🏡 Vila das Famílias",
 			"x": 1800,
@@ -106,7 +106,7 @@
 			"height": 436
 		},
 		{
-			"id": "g163",
+			"id": "g162",
 			"type": "group",
 			"label": "🛒 Bairro do Comércio",
 			"x": 1430,
@@ -115,7 +115,7 @@
 			"height": 436
 		},
 		{
-			"id": "g156",
+			"id": "g155",
 			"type": "group",
 			"label": "🌾 Várzea",
 			"x": 1060,
@@ -124,7 +124,7 @@
 			"height": 502
 		},
 		{
-			"id": "g140",
+			"id": "g139",
 			"type": "group",
 			"label": "⏱ 30 min",
 			"x": 540,
@@ -134,7 +134,7 @@
 			"color": "2"
 		},
 		{
-			"id": "g123",
+			"id": "g122",
 			"type": "group",
 			"label": "⏱ 10 min",
 			"x": 40,
@@ -144,7 +144,7 @@
 			"color": "2"
 		},
 		{
-			"id": "g112",
+			"id": "g111",
 			"type": "group",
 			"label": "📖 Parte 1: ordem de leitura do mestre",
 			"x": 0,
@@ -153,7 +153,7 @@
 			"height": 1504
 		},
 		{
-			"id": "g104",
+			"id": "g103",
 			"type": "group",
 			"label": "8 · Véspera do jogo",
 			"x": 4000,
@@ -162,7 +162,7 @@
 			"height": 312
 		},
 		{
-			"id": "g100",
+			"id": "g099",
 			"type": "group",
 			"label": "7 · Material de mesa",
 			"x": 3540,
@@ -171,7 +171,7 @@
 			"height": 642
 		},
 		{
-			"id": "g091",
+			"id": "g090",
 			"type": "group",
 			"label": "6 · Regras e condução",
 			"x": 3080,
@@ -180,7 +180,7 @@
 			"height": 510
 		},
 		{
-			"id": "g084",
+			"id": "g083",
 			"type": "group",
 			"label": "5 · Os NPCs, por bairro",
 			"x": 2250,
@@ -189,7 +189,7 @@
 			"height": 1384
 		},
 		{
-			"id": "g083",
+			"id": "g082",
 			"type": "group",
 			"label": "📻 Passado e campanha",
 			"x": 2640,
@@ -198,7 +198,7 @@
 			"height": 172
 		},
 		{
-			"id": "g080",
+			"id": "g079",
 			"type": "group",
 			"label": "🛡️ Muralha / Guarda",
 			"x": 2640,
@@ -207,7 +207,7 @@
 			"height": 106
 		},
 		{
-			"id": "g078",
+			"id": "g077",
 			"type": "group",
 			"label": "🏡 Vila das Famílias",
 			"x": 2270,
@@ -216,7 +216,7 @@
 			"height": 238
 		},
 		{
-			"id": "g074",
+			"id": "g073",
 			"type": "group",
 			"label": "🛒 Bairro do Comércio",
 			"x": 2640,
@@ -225,7 +225,7 @@
 			"height": 304
 		},
 		{
-			"id": "g069",
+			"id": "g068",
 			"type": "group",
 			"label": "🌾 Várzea",
 			"x": 2270,
@@ -234,7 +234,7 @@
 			"height": 370
 		},
 		{
-			"id": "g063",
+			"id": "g062",
 			"type": "group",
 			"label": "⛪ Bairro do Mosteiro",
 			"x": 2640,
@@ -243,7 +243,7 @@
 			"height": 436
 		},
 		{
-			"id": "g056",
+			"id": "g055",
 			"type": "group",
 			"label": "🏛️ Bairro do Conselho",
 			"x": 2270,
@@ -252,7 +252,7 @@
 			"height": 370
 		},
 		{
-			"id": "g048",
+			"id": "g047",
 			"type": "group",
 			"label": "4 · A turma",
 			"x": 1790,
@@ -261,7 +261,7 @@
 			"height": 576
 		},
 		{
-			"id": "g040",
+			"id": "g039",
 			"type": "group",
 			"label": "3 · O Refúgio, anel por anel",
 			"x": 960,
@@ -270,7 +270,7 @@
 			"height": 1182
 		},
 		{
-			"id": "g039",
+			"id": "g038",
 			"type": "group",
 			"label": "Fora da muralha e embaixo",
 			"x": 980,
@@ -279,7 +279,7 @@
 			"height": 370
 		},
 		{
-			"id": "g033",
+			"id": "g032",
 			"type": "group",
 			"label": "Anel 4 · Centro",
 			"x": 1350,
@@ -288,7 +288,7 @@
 			"height": 370
 		},
 		{
-			"id": "g027",
+			"id": "g026",
 			"type": "group",
 			"label": "Anel 3 · Bairros",
 			"x": 980,
@@ -297,7 +297,7 @@
 			"height": 370
 		},
 		{
-			"id": "g021",
+			"id": "g020",
 			"type": "group",
 			"label": "Anel 2 · Campos",
 			"x": 1350,
@@ -306,7 +306,7 @@
 			"height": 172
 		},
 		{
-			"id": "g018",
+			"id": "g017",
 			"type": "group",
 			"label": "Anel 1 · Muralha",
 			"x": 980,
@@ -315,7 +315,7 @@
 			"height": 106
 		},
 		{
-			"id": "g014",
+			"id": "g013",
 			"type": "group",
 			"label": "2 · O que está por trás",
 			"x": 500,
@@ -324,13 +324,13 @@
 			"height": 510
 		},
 		{
-			"id": "g007",
+			"id": "g006",
 			"type": "group",
 			"label": "1 · Comece aqui",
 			"x": 40,
 			"y": 60,
 			"width": 380,
-			"height": 378
+			"height": 312
 		},
 		{
 			"id": "t000",
@@ -372,7 +372,7 @@
 		{
 			"id": "f004",
 			"type": "file",
-			"file": "00 Início.md",
+			"file": "01 Mestre/Visão geral.md",
 			"x": 60,
 			"y": 220,
 			"width": 340,
@@ -381,23 +381,14 @@
 		{
 			"id": "f005",
 			"type": "file",
-			"file": "01 Mestre/Visão geral.md",
+			"file": "01 Mestre/A verdade.md",
 			"x": 60,
 			"y": 286,
 			"width": 340,
 			"height": 56
 		},
 		{
-			"id": "f006",
-			"type": "file",
-			"file": "01 Mestre/A verdade.md",
-			"x": 60,
-			"y": 352,
-			"width": 340,
-			"height": 56
-		},
-		{
-			"id": "t008",
+			"id": "t007",
 			"type": "text",
 			"text": "## 2 · O que está por trás\nA religião, a infecção e as ameaças.",
 			"x": 520,
@@ -406,7 +397,7 @@
 			"height": 110
 		},
 		{
-			"id": "f009",
+			"id": "f008",
 			"type": "file",
 			"file": "01 Mestre/A fé da Mãe.md",
 			"x": 520,
@@ -415,7 +406,7 @@
 			"height": 56
 		},
 		{
-			"id": "f010",
+			"id": "f009",
 			"type": "file",
 			"file": "01 Mestre/A Assimilação no Refúgio.md",
 			"x": 520,
@@ -424,7 +415,7 @@
 			"height": 56
 		},
 		{
-			"id": "f011",
+			"id": "f010",
 			"type": "file",
 			"file": "05 Ameaças/Senhora das Hortênsias.md",
 			"x": 520,
@@ -434,7 +425,7 @@
 			"color": "6"
 		},
 		{
-			"id": "f012",
+			"id": "f011",
 			"type": "file",
 			"file": "05 Ameaças/Brotos.md",
 			"x": 520,
@@ -444,7 +435,7 @@
 			"color": "6"
 		},
 		{
-			"id": "f013",
+			"id": "f012",
 			"type": "file",
 			"file": "05 Ameaças/Assimilados de fora.md",
 			"x": 520,
@@ -454,7 +445,7 @@
 			"color": "6"
 		},
 		{
-			"id": "t015",
+			"id": "t014",
 			"type": "text",
 			"text": "## 3 · O Refúgio, anel por anel\nLeia a visão geral; as regiões podem ser folheadas.",
 			"x": 980,
@@ -463,7 +454,7 @@
 			"height": 110
 		},
 		{
-			"id": "f016",
+			"id": "f015",
 			"type": "file",
 			"file": "03 Regiões/O Refúgio São Miguel.md",
 			"x": 980,
@@ -473,7 +464,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f017",
+			"id": "f016",
 			"type": "file",
 			"file": "03 Regiões/Muralha.md",
 			"x": 1000,
@@ -483,7 +474,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f019",
+			"id": "f018",
 			"type": "file",
 			"file": "03 Regiões/Fazendas.md",
 			"x": 1370,
@@ -493,7 +484,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f020",
+			"id": "f019",
 			"type": "file",
 			"file": "03 Regiões/Campo de tiro ao alvo.md",
 			"x": 1370,
@@ -503,7 +494,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f022",
+			"id": "f021",
 			"type": "file",
 			"file": "03 Regiões/Várzea.md",
 			"x": 1000,
@@ -513,7 +504,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f023",
+			"id": "f022",
 			"type": "file",
 			"file": "03 Regiões/Vila das Famílias.md",
 			"x": 1000,
@@ -523,7 +514,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f024",
+			"id": "f023",
 			"type": "file",
 			"file": "03 Regiões/Bairro do Comércio.md",
 			"x": 1000,
@@ -533,7 +524,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f025",
+			"id": "f024",
 			"type": "file",
 			"file": "03 Regiões/Bairro do Mosteiro.md",
 			"x": 1000,
@@ -543,7 +534,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f026",
+			"id": "f025",
 			"type": "file",
 			"file": "03 Regiões/Bairro do Conselho.md",
 			"x": 1000,
@@ -553,7 +544,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f028",
+			"id": "f027",
 			"type": "file",
 			"file": "03 Regiões/Igreja da Mãe.md",
 			"x": 1370,
@@ -563,7 +554,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f029",
+			"id": "f028",
 			"type": "file",
 			"file": "03 Regiões/Estufa e Jardim Sagrado.md",
 			"x": 1370,
@@ -573,7 +564,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f030",
+			"id": "f029",
 			"type": "file",
 			"file": "03 Regiões/Praça de eventos.md",
 			"x": 1370,
@@ -583,7 +574,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f031",
+			"id": "f030",
 			"type": "file",
 			"file": "03 Regiões/Sucata.md",
 			"x": 1370,
@@ -593,7 +584,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f032",
+			"id": "f031",
 			"type": "file",
 			"file": "03 Regiões/Armazém.md",
 			"x": 1370,
@@ -603,7 +594,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f034",
+			"id": "f033",
 			"type": "file",
 			"file": "03 Regiões/Ruínas de São Miguel.md",
 			"x": 1000,
@@ -613,7 +604,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f035",
+			"id": "f034",
 			"type": "file",
 			"file": "03 Regiões/Caixa d'água (clubinho).md",
 			"x": 1000,
@@ -623,7 +614,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f036",
+			"id": "f035",
 			"type": "file",
 			"file": "03 Regiões/Poço velho.md",
 			"x": 1000,
@@ -633,7 +624,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f037",
+			"id": "f036",
 			"type": "file",
 			"file": "03 Regiões/Túneis da Estação.md",
 			"x": 1000,
@@ -643,7 +634,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f038",
+			"id": "f037",
 			"type": "file",
 			"file": "03 Regiões/Covil da Senhora.md",
 			"x": 1000,
@@ -653,7 +644,7 @@
 			"color": "4"
 		},
 		{
-			"id": "t041",
+			"id": "t040",
 			"type": "text",
 			"text": "## 4 · A turma\nOs jogadores, o amigo que some e as reservas.",
 			"x": 1810,
@@ -662,7 +653,7 @@
 			"height": 110
 		},
 		{
-			"id": "f042",
+			"id": "f041",
 			"type": "file",
 			"file": "06 Jogadores/Alkis Praryti.md",
 			"x": 1810,
@@ -672,7 +663,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f043",
+			"id": "f042",
 			"type": "file",
 			"file": "06 Jogadores/Scott Summers.md",
 			"x": 1810,
@@ -682,7 +673,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f044",
+			"id": "f043",
 			"type": "file",
 			"file": "06 Jogadores/Luma.md",
 			"x": 1810,
@@ -692,7 +683,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f045",
+			"id": "f044",
 			"type": "file",
 			"file": "06 Jogadores/Maxine Rossi Roxane.md",
 			"x": 1810,
@@ -702,7 +693,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f046",
+			"id": "f045",
 			"type": "file",
 			"file": "04 NPCs/Davi.md",
 			"x": 1810,
@@ -712,7 +703,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f047",
+			"id": "f046",
 			"type": "file",
 			"file": "06 Jogadores/z Personagens prontos.md",
 			"x": 1810,
@@ -721,7 +712,7 @@
 			"height": 56
 		},
 		{
-			"id": "t049",
+			"id": "t048",
 			"type": "text",
 			"text": "## 5 · Os NPCs, por bairro\nComece pela lista. Os do Conselho e do Mosteiro movem a trama.",
 			"x": 2270,
@@ -730,7 +721,7 @@
 			"height": 110
 		},
 		{
-			"id": "f050",
+			"id": "f049",
 			"type": "file",
 			"file": "04 NPCs/Lista de NPCs.md",
 			"x": 2270,
@@ -739,7 +730,7 @@
 			"height": 56
 		},
 		{
-			"id": "f051",
+			"id": "f050",
 			"type": "file",
 			"file": "04 NPCs/Augusto Brandão.md",
 			"x": 2290,
@@ -749,7 +740,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f052",
+			"id": "f051",
 			"type": "file",
 			"file": "04 NPCs/Helena Brandão.md",
 			"x": 2290,
@@ -759,7 +750,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f053",
+			"id": "f052",
 			"type": "file",
 			"file": "04 NPCs/Escrivão Otávio.md",
 			"x": 2290,
@@ -769,7 +760,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f054",
+			"id": "f053",
 			"type": "file",
 			"file": "04 NPCs/Dona Benedita.md",
 			"x": 2290,
@@ -779,7 +770,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f055",
+			"id": "f054",
 			"type": "file",
 			"file": "04 NPCs/Tenente Ivo Castanho.md",
 			"x": 2290,
@@ -789,7 +780,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f057",
+			"id": "f056",
 			"type": "file",
 			"file": "04 NPCs/Madre Celina.md",
 			"x": 2660,
@@ -799,7 +790,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f058",
+			"id": "f057",
 			"type": "file",
 			"file": "04 NPCs/Irmão Tobias.md",
 			"x": 2660,
@@ -809,7 +800,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f059",
+			"id": "f058",
 			"type": "file",
 			"file": "04 NPCs/Irmã Glória.md",
 			"x": 2660,
@@ -819,7 +810,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f060",
+			"id": "f059",
 			"type": "file",
 			"file": "04 NPCs/Frei Anselmo.md",
 			"x": 2660,
@@ -829,7 +820,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f061",
+			"id": "f060",
 			"type": "file",
 			"file": "04 NPCs/Noviça Bia.md",
 			"x": 2660,
@@ -839,7 +830,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f062",
+			"id": "f061",
 			"type": "file",
 			"file": "04 NPCs/Seu Abílio e Dona Zuleica.md",
 			"x": 2660,
@@ -849,7 +840,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f064",
+			"id": "f063",
 			"type": "file",
 			"file": "04 NPCs/Dona Iracema.md",
 			"x": 2290,
@@ -859,7 +850,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f065",
+			"id": "f064",
 			"type": "file",
 			"file": "04 NPCs/Lia.md",
 			"x": 2290,
@@ -869,7 +860,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f066",
+			"id": "f065",
 			"type": "file",
 			"file": "04 NPCs/Rute.md",
 			"x": 2290,
@@ -879,7 +870,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f067",
+			"id": "f066",
 			"type": "file",
 			"file": "04 NPCs/Seu Joaquim.md",
 			"x": 2290,
@@ -889,7 +880,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f068",
+			"id": "f067",
 			"type": "file",
 			"file": "04 NPCs/Família Summers.md",
 			"x": 2290,
@@ -899,7 +890,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f070",
+			"id": "f069",
 			"type": "file",
 			"file": "04 NPCs/Família Rossi.md",
 			"x": 2660,
@@ -909,7 +900,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f071",
+			"id": "f070",
 			"type": "file",
 			"file": "04 NPCs/Dona Cidinha.md",
 			"x": 2660,
@@ -919,7 +910,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f072",
+			"id": "f071",
 			"type": "file",
 			"file": "04 NPCs/Nonato do Rádio.md",
 			"x": 2660,
@@ -929,7 +920,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f073",
+			"id": "f072",
 			"type": "file",
 			"file": "04 NPCs/Valdir Côrtes.md",
 			"x": 2660,
@@ -939,7 +930,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f075",
+			"id": "f074",
 			"type": "file",
 			"file": "04 NPCs/Professora Clarice.md",
 			"x": 2290,
@@ -949,7 +940,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f076",
+			"id": "f075",
 			"type": "file",
 			"file": "04 NPCs/Seu Lauro.md",
 			"x": 2290,
@@ -959,7 +950,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f077",
+			"id": "f076",
 			"type": "file",
 			"file": "04 NPCs/Dona Leonor Vasques.md",
 			"x": 2290,
@@ -969,7 +960,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f079",
+			"id": "f078",
 			"type": "file",
 			"file": "04 NPCs/Capitã Rosa Vasconcelos.md",
 			"x": 2660,
@@ -979,7 +970,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f081",
+			"id": "f080",
 			"type": "file",
 			"file": "04 NPCs/Dra. Marta.md",
 			"x": 2660,
@@ -989,7 +980,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f082",
+			"id": "f081",
 			"type": "file",
 			"file": "04 NPCs/Dr. Henrique Sá.md",
 			"x": 2660,
@@ -999,7 +990,7 @@
 			"color": "5"
 		},
 		{
-			"id": "t085",
+			"id": "t084",
 			"type": "text",
 			"text": "## 6 · Regras e condução\nComo rolar, a estrutura e a pressão.",
 			"x": 3100,
@@ -1008,7 +999,7 @@
 			"height": 110
 		},
 		{
-			"id": "f086",
+			"id": "f085",
 			"type": "file",
 			"file": "09 Regras/Regras rápidas.md",
 			"x": 3100,
@@ -1017,7 +1008,7 @@
 			"height": 56
 		},
 		{
-			"id": "f087",
+			"id": "f086",
 			"type": "file",
 			"file": "02 Cenas/Roteiro de cenas.md",
 			"x": 3100,
@@ -1026,7 +1017,7 @@
 			"height": 56
 		},
 		{
-			"id": "f088",
+			"id": "f087",
 			"type": "file",
 			"file": "01 Mestre/Pistas.md",
 			"x": 3100,
@@ -1035,7 +1026,7 @@
 			"height": 56
 		},
 		{
-			"id": "f089",
+			"id": "f088",
 			"type": "file",
 			"file": "01 Mestre/Relógio da Raiz.md",
 			"x": 3100,
@@ -1044,7 +1035,7 @@
 			"height": 56
 		},
 		{
-			"id": "f090",
+			"id": "f089",
 			"type": "file",
 			"file": "07 Desafios/Desafios.md",
 			"x": 3100,
@@ -1054,7 +1045,7 @@
 			"color": "1"
 		},
 		{
-			"id": "t092",
+			"id": "t091",
 			"type": "text",
 			"text": "## 7 · Material de mesa\nImprima ou deixe à mão.",
 			"x": 3560,
@@ -1063,7 +1054,7 @@
 			"height": 110
 		},
 		{
-			"id": "f093",
+			"id": "f092",
 			"type": "file",
 			"file": "08 Handouts/Handouts.md",
 			"x": 3560,
@@ -1073,7 +1064,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f094",
+			"id": "f093",
 			"type": "file",
 			"file": "08 Handouts/Handout 1 - O pano de Dona Iracema.md",
 			"x": 3560,
@@ -1083,7 +1074,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f095",
+			"id": "f094",
 			"type": "file",
 			"file": "08 Handouts/Handout 2 - Página do Livro do Dízimo.md",
 			"x": 3560,
@@ -1093,7 +1084,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f096",
+			"id": "f095",
 			"type": "file",
 			"file": "08 Handouts/Handout 3 - Diário de pesquisa.md",
 			"x": 3560,
@@ -1103,7 +1094,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f097",
+			"id": "f096",
 			"type": "file",
 			"file": "08 Handouts/Handout 4 - Desenho da escola.md",
 			"x": 3560,
@@ -1113,7 +1104,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f098",
+			"id": "f097",
 			"type": "file",
 			"file": "08 Handouts/Handout 5 - Cartaz dos divulgadores.md",
 			"x": 3560,
@@ -1123,7 +1114,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f099",
+			"id": "f098",
 			"type": "file",
 			"file": "08 Handouts/Livro do Dízimo.md",
 			"x": 3560,
@@ -1133,7 +1124,7 @@
 			"color": "3"
 		},
 		{
-			"id": "t101",
+			"id": "t100",
 			"type": "text",
 			"text": "## 8 · Véspera do jogo\nRevisão final e anotações.",
 			"x": 4020,
@@ -1142,7 +1133,7 @@
 			"height": 110
 		},
 		{
-			"id": "f102",
+			"id": "f101",
 			"type": "file",
 			"file": "01 Mestre/Dicas e checklist.md",
 			"x": 4020,
@@ -1151,7 +1142,7 @@
 			"height": 56
 		},
 		{
-			"id": "f103",
+			"id": "f102",
 			"type": "file",
 			"file": "10 Sessões/Sessão 01.md",
 			"x": 4020,
@@ -1160,7 +1151,7 @@
 			"height": 56
 		},
 		{
-			"id": "t113",
+			"id": "t112",
 			"type": "text",
 			"text": "⬇️ Com tudo lido, conduza a sessão seguindo as cenas abaixo, da esquerda para a direita.",
 			"x": 0,
@@ -1170,7 +1161,7 @@
 			"color": "2"
 		},
 		{
-			"id": "f114",
+			"id": "f113",
 			"type": "file",
 			"file": "02 Cenas/Cena 0 - Abertura.md",
 			"x": 60,
@@ -1180,7 +1171,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t115",
+			"id": "t114",
 			"type": "text",
 			"text": "**🟢 Locais**",
 			"x": 60,
@@ -1189,7 +1180,7 @@
 			"height": 46
 		},
 		{
-			"id": "f116",
+			"id": "f115",
 			"type": "file",
 			"file": "03 Regiões/Caixa d'água (clubinho).md",
 			"x": 60,
@@ -1199,7 +1190,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f117",
+			"id": "f116",
 			"type": "file",
 			"file": "03 Regiões/Praça de eventos.md",
 			"x": 60,
@@ -1209,7 +1200,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f118",
+			"id": "f117",
 			"type": "file",
 			"file": "03 Regiões/Igreja da Mãe.md",
 			"x": 60,
@@ -1219,7 +1210,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f119",
+			"id": "f118",
 			"type": "file",
 			"file": "03 Regiões/Muralha.md",
 			"x": 60,
@@ -1229,7 +1220,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f120",
+			"id": "f119",
 			"type": "file",
 			"file": "03 Regiões/Ruínas de São Miguel.md",
 			"x": 60,
@@ -1239,7 +1230,7 @@
 			"color": "4"
 		},
 		{
-			"id": "t121",
+			"id": "t120",
 			"type": "text",
 			"text": "**🔵 Personagens**",
 			"x": 60,
@@ -1248,7 +1239,7 @@
 			"height": 46
 		},
 		{
-			"id": "f122",
+			"id": "f121",
 			"type": "file",
 			"file": "04 NPCs/Davi.md",
 			"x": 60,
@@ -1258,7 +1249,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f124",
+			"id": "f123",
 			"type": "file",
 			"file": "02 Cenas/Cena 1 - A Festa da Colheita.md",
 			"x": 560,
@@ -1268,7 +1259,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t125",
+			"id": "t124",
 			"type": "text",
 			"text": "**🔴 Desafio**",
 			"x": 560,
@@ -1277,7 +1268,7 @@
 			"height": 46
 		},
 		{
-			"id": "f126",
+			"id": "f125",
 			"type": "file",
 			"file": "07 Desafios/D1 - Fugir de casa.md",
 			"x": 560,
@@ -1287,7 +1278,7 @@
 			"color": "1"
 		},
 		{
-			"id": "t127",
+			"id": "t126",
 			"type": "text",
 			"text": "**🟢 Locais**",
 			"x": 560,
@@ -1296,7 +1287,7 @@
 			"height": 46
 		},
 		{
-			"id": "f128",
+			"id": "f127",
 			"type": "file",
 			"file": "03 Regiões/Praça de eventos.md",
 			"x": 560,
@@ -1306,7 +1297,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f129",
+			"id": "f128",
 			"type": "file",
 			"file": "03 Regiões/Várzea.md",
 			"x": 560,
@@ -1316,7 +1307,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f130",
+			"id": "f129",
 			"type": "file",
 			"file": "03 Regiões/Sucata.md",
 			"x": 560,
@@ -1326,7 +1317,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f131",
+			"id": "f130",
 			"type": "file",
 			"file": "03 Regiões/Vila das Famílias.md",
 			"x": 560,
@@ -1336,7 +1327,7 @@
 			"color": "4"
 		},
 		{
-			"id": "t132",
+			"id": "t131",
 			"type": "text",
 			"text": "**🔵 NPCs**",
 			"x": 560,
@@ -1345,7 +1336,7 @@
 			"height": 46
 		},
 		{
-			"id": "f133",
+			"id": "f132",
 			"type": "file",
 			"file": "04 NPCs/Davi.md",
 			"x": 560,
@@ -1355,7 +1346,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f134",
+			"id": "f133",
 			"type": "file",
 			"file": "04 NPCs/Augusto Brandão.md",
 			"x": 560,
@@ -1365,7 +1356,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f135",
+			"id": "f134",
 			"type": "file",
 			"file": "04 NPCs/Madre Celina.md",
 			"x": 560,
@@ -1375,7 +1366,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f136",
+			"id": "f135",
 			"type": "file",
 			"file": "04 NPCs/Capitã Rosa Vasconcelos.md",
 			"x": 560,
@@ -1385,7 +1376,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f137",
+			"id": "f136",
 			"type": "file",
 			"file": "04 NPCs/Tenente Ivo Castanho.md",
 			"x": 560,
@@ -1395,7 +1386,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f138",
+			"id": "f137",
 			"type": "file",
 			"file": "04 NPCs/Dona Leonor Vasques.md",
 			"x": 560,
@@ -1405,7 +1396,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f139",
+			"id": "f138",
 			"type": "file",
 			"file": "04 NPCs/Lia.md",
 			"x": 560,
@@ -1415,7 +1406,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f141",
+			"id": "f140",
 			"type": "file",
 			"file": "02 Cenas/Cena 2 - Investigação.md",
 			"x": 1060,
@@ -1425,7 +1416,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t142",
+			"id": "t141",
 			"type": "text",
 			"text": "**⚪ Ferramentas do mestre**",
 			"x": 1060,
@@ -1434,7 +1425,7 @@
 			"height": 46
 		},
 		{
-			"id": "f143",
+			"id": "f142",
 			"type": "file",
 			"file": "01 Mestre/Pistas.md",
 			"x": 1060,
@@ -1443,7 +1434,7 @@
 			"height": 56
 		},
 		{
-			"id": "f144",
+			"id": "f143",
 			"type": "file",
 			"file": "01 Mestre/Relógio da Raiz.md",
 			"x": 1060,
@@ -1452,7 +1443,7 @@
 			"height": 56
 		},
 		{
-			"id": "t145",
+			"id": "t144",
 			"type": "text",
 			"text": "**🔴 Desafios**",
 			"x": 1615,
@@ -1461,7 +1452,7 @@
 			"height": 46
 		},
 		{
-			"id": "f146",
+			"id": "f145",
 			"type": "file",
 			"file": "07 Desafios/D2 - Invadir a Casa do Conselho.md",
 			"x": 1615,
@@ -1471,7 +1462,7 @@
 			"color": "1"
 		},
 		{
-			"id": "f147",
+			"id": "f146",
 			"type": "file",
 			"file": "07 Desafios/D3 - Raízes no bueiro.md",
 			"x": 1615,
@@ -1481,7 +1472,7 @@
 			"color": "1"
 		},
 		{
-			"id": "t148",
+			"id": "t147",
 			"type": "text",
 			"text": "**🗺️ Para onde ir: um quadro por bairro**",
 			"x": 1060,
@@ -1490,7 +1481,7 @@
 			"height": 46
 		},
 		{
-			"id": "f149",
+			"id": "f148",
 			"type": "file",
 			"file": "03 Regiões/Várzea.md",
 			"x": 1080,
@@ -1500,7 +1491,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f150",
+			"id": "f149",
 			"type": "file",
 			"file": "03 Regiões/Poço velho.md",
 			"x": 1080,
@@ -1510,7 +1501,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f151",
+			"id": "f150",
 			"type": "file",
 			"file": "04 NPCs/Dona Iracema.md",
 			"x": 1080,
@@ -1520,7 +1511,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f152",
+			"id": "f151",
 			"type": "file",
 			"file": "04 NPCs/Seu Joaquim.md",
 			"x": 1080,
@@ -1530,7 +1521,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f153",
+			"id": "f152",
 			"type": "file",
 			"file": "04 NPCs/Lia.md",
 			"x": 1080,
@@ -1540,7 +1531,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f154",
+			"id": "f153",
 			"type": "file",
 			"file": "04 NPCs/Rute.md",
 			"x": 1080,
@@ -1550,7 +1541,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f155",
+			"id": "f154",
 			"type": "file",
 			"file": "08 Handouts/Handout 1 - O pano de Dona Iracema.md",
 			"x": 1080,
@@ -1560,7 +1551,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f157",
+			"id": "f156",
 			"type": "file",
 			"file": "03 Regiões/Bairro do Comércio.md",
 			"x": 1450,
@@ -1570,7 +1561,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f158",
+			"id": "f157",
 			"type": "file",
 			"file": "04 NPCs/Dona Cidinha.md",
 			"x": 1450,
@@ -1580,7 +1571,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f159",
+			"id": "f158",
 			"type": "file",
 			"file": "04 NPCs/Nonato do Rádio.md",
 			"x": 1450,
@@ -1590,7 +1581,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f160",
+			"id": "f159",
 			"type": "file",
 			"file": "04 NPCs/Valdir Côrtes.md",
 			"x": 1450,
@@ -1600,7 +1591,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f161",
+			"id": "f160",
 			"type": "file",
 			"file": "04 NPCs/Família Rossi.md",
 			"x": 1450,
@@ -1610,7 +1601,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f162",
+			"id": "f161",
 			"type": "file",
 			"file": "08 Handouts/Handout 5 - Cartaz dos divulgadores.md",
 			"x": 1450,
@@ -1620,7 +1611,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f164",
+			"id": "f163",
 			"type": "file",
 			"file": "03 Regiões/Vila das Famílias.md",
 			"x": 1820,
@@ -1630,7 +1621,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f165",
+			"id": "f164",
 			"type": "file",
 			"file": "04 NPCs/Professora Clarice.md",
 			"x": 1820,
@@ -1640,7 +1631,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f166",
+			"id": "f165",
 			"type": "file",
 			"file": "04 NPCs/Seu Lauro.md",
 			"x": 1820,
@@ -1650,7 +1641,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f167",
+			"id": "f166",
 			"type": "file",
 			"file": "04 NPCs/Dona Leonor Vasques.md",
 			"x": 1820,
@@ -1660,7 +1651,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f168",
+			"id": "f167",
 			"type": "file",
 			"file": "04 NPCs/Helena Brandão.md",
 			"x": 1820,
@@ -1670,7 +1661,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f169",
+			"id": "f168",
 			"type": "file",
 			"file": "08 Handouts/Handout 4 - Desenho da escola.md",
 			"x": 1820,
@@ -1680,7 +1671,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f171",
+			"id": "f170",
 			"type": "file",
 			"file": "03 Regiões/Bairro do Conselho.md",
 			"x": 1450,
@@ -1690,7 +1681,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f172",
+			"id": "f171",
 			"type": "file",
 			"file": "04 NPCs/Augusto Brandão.md",
 			"x": 1450,
@@ -1700,7 +1691,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f173",
+			"id": "f172",
 			"type": "file",
 			"file": "04 NPCs/Escrivão Otávio.md",
 			"x": 1450,
@@ -1710,7 +1701,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f174",
+			"id": "f173",
 			"type": "file",
 			"file": "04 NPCs/Dona Benedita.md",
 			"x": 1450,
@@ -1720,7 +1711,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f175",
+			"id": "f174",
 			"type": "file",
 			"file": "04 NPCs/Tenente Ivo Castanho.md",
 			"x": 1450,
@@ -1730,7 +1721,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f176",
+			"id": "f175",
 			"type": "file",
 			"file": "08 Handouts/Handout 2 - Página do Livro do Dízimo.md",
 			"x": 1450,
@@ -1740,7 +1731,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f177",
+			"id": "f176",
 			"type": "file",
 			"file": "08 Handouts/Livro do Dízimo.md",
 			"x": 1450,
@@ -1750,7 +1741,7 @@
 			"color": "3"
 		},
 		{
-			"id": "f179",
+			"id": "f178",
 			"type": "file",
 			"file": "03 Regiões/Bairro do Mosteiro.md",
 			"x": 1820,
@@ -1760,7 +1751,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f180",
+			"id": "f179",
 			"type": "file",
 			"file": "03 Regiões/Igreja da Mãe.md",
 			"x": 1820,
@@ -1770,7 +1761,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f181",
+			"id": "f180",
 			"type": "file",
 			"file": "03 Regiões/Estufa e Jardim Sagrado.md",
 			"x": 1820,
@@ -1780,7 +1771,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f182",
+			"id": "f181",
 			"type": "file",
 			"file": "04 NPCs/Madre Celina.md",
 			"x": 1820,
@@ -1790,7 +1781,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f183",
+			"id": "f182",
 			"type": "file",
 			"file": "04 NPCs/Irmão Tobias.md",
 			"x": 1820,
@@ -1800,7 +1791,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f184",
+			"id": "f183",
 			"type": "file",
 			"file": "04 NPCs/Irmã Glória.md",
 			"x": 1820,
@@ -1810,7 +1801,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f185",
+			"id": "f184",
 			"type": "file",
 			"file": "04 NPCs/Frei Anselmo.md",
 			"x": 1820,
@@ -1820,7 +1811,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f186",
+			"id": "f185",
 			"type": "file",
 			"file": "04 NPCs/Noviça Bia.md",
 			"x": 1820,
@@ -1830,7 +1821,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f188",
+			"id": "f187",
 			"type": "file",
 			"file": "03 Regiões/Fazendas.md",
 			"x": 1080,
@@ -1840,7 +1831,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f189",
+			"id": "f188",
 			"type": "file",
 			"file": "03 Regiões/Campo de tiro ao alvo.md",
 			"x": 1080,
@@ -1850,7 +1841,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f190",
+			"id": "f189",
 			"type": "file",
 			"file": "03 Regiões/Muralha.md",
 			"x": 1080,
@@ -1860,7 +1851,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f191",
+			"id": "f190",
 			"type": "file",
 			"file": "03 Regiões/Sucata.md",
 			"x": 1080,
@@ -1870,7 +1861,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f192",
+			"id": "f191",
 			"type": "file",
 			"file": "03 Regiões/Armazém.md",
 			"x": 1080,
@@ -1880,7 +1871,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f193",
+			"id": "f192",
 			"type": "file",
 			"file": "04 NPCs/Capitã Rosa Vasconcelos.md",
 			"x": 1080,
@@ -1890,7 +1881,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f196",
+			"id": "f195",
 			"type": "file",
 			"file": "02 Cenas/Cena 3 - A Noite do Dízimo.md",
 			"x": 2260,
@@ -1900,7 +1891,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t197",
+			"id": "t196",
 			"type": "text",
 			"text": "**🔴 Desafio**",
 			"x": 2260,
@@ -1909,7 +1900,7 @@
 			"height": 46
 		},
 		{
-			"id": "f198",
+			"id": "f197",
 			"type": "file",
 			"file": "07 Desafios/D4 - A Noite do Dízimo.md",
 			"x": 2260,
@@ -1919,7 +1910,7 @@
 			"color": "1"
 		},
 		{
-			"id": "t199",
+			"id": "t198",
 			"type": "text",
 			"text": "**🟡 Handout**",
 			"x": 2260,
@@ -1928,7 +1919,7 @@
 			"height": 46
 		},
 		{
-			"id": "f200",
+			"id": "f199",
 			"type": "file",
 			"file": "08 Handouts/Livro do Dízimo.md",
 			"x": 2260,
@@ -1938,7 +1929,7 @@
 			"color": "3"
 		},
 		{
-			"id": "t201",
+			"id": "t200",
 			"type": "text",
 			"text": "**🟢 Locais**",
 			"x": 2260,
@@ -1947,7 +1938,7 @@
 			"height": 46
 		},
 		{
-			"id": "f202",
+			"id": "f201",
 			"type": "file",
 			"file": "03 Regiões/Praça de eventos.md",
 			"x": 2260,
@@ -1957,7 +1948,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f203",
+			"id": "f202",
 			"type": "file",
 			"file": "03 Regiões/Estufa e Jardim Sagrado.md",
 			"x": 2260,
@@ -1967,7 +1958,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f204",
+			"id": "f203",
 			"type": "file",
 			"file": "03 Regiões/Várzea.md",
 			"x": 2260,
@@ -1977,7 +1968,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f205",
+			"id": "f204",
 			"type": "file",
 			"file": "03 Regiões/Bairro do Conselho.md",
 			"x": 2260,
@@ -1987,7 +1978,7 @@
 			"color": "4"
 		},
 		{
-			"id": "t206",
+			"id": "t205",
 			"type": "text",
 			"text": "**🔵 NPCs**",
 			"x": 2260,
@@ -1996,7 +1987,7 @@
 			"height": 46
 		},
 		{
-			"id": "f207",
+			"id": "f206",
 			"type": "file",
 			"file": "04 NPCs/Madre Celina.md",
 			"x": 2260,
@@ -2006,7 +1997,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f208",
+			"id": "f207",
 			"type": "file",
 			"file": "04 NPCs/Augusto Brandão.md",
 			"x": 2260,
@@ -2016,7 +2007,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f209",
+			"id": "f208",
 			"type": "file",
 			"file": "04 NPCs/Capitã Rosa Vasconcelos.md",
 			"x": 2260,
@@ -2026,7 +2017,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f210",
+			"id": "f209",
 			"type": "file",
 			"file": "04 NPCs/Tenente Ivo Castanho.md",
 			"x": 2260,
@@ -2036,7 +2027,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f211",
+			"id": "f210",
 			"type": "file",
 			"file": "04 NPCs/Dona Benedita.md",
 			"x": 2260,
@@ -2046,7 +2037,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f212",
+			"id": "f211",
 			"type": "file",
 			"file": "04 NPCs/Lia.md",
 			"x": 2260,
@@ -2056,7 +2047,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f213",
+			"id": "f212",
 			"type": "file",
 			"file": "04 NPCs/Helena Brandão.md",
 			"x": 2260,
@@ -2066,7 +2057,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f215",
+			"id": "f214",
 			"type": "file",
 			"file": "02 Cenas/Cena 4 - A Descida.md",
 			"x": 2760,
@@ -2076,7 +2067,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t216",
+			"id": "t215",
 			"type": "text",
 			"text": "**🔴 Desafio**",
 			"x": 2760,
@@ -2085,7 +2076,7 @@
 			"height": 46
 		},
 		{
-			"id": "f217",
+			"id": "f216",
 			"type": "file",
 			"file": "07 Desafios/D5 - Túneis e casulos.md",
 			"x": 2760,
@@ -2095,7 +2086,7 @@
 			"color": "1"
 		},
 		{
-			"id": "t218",
+			"id": "t217",
 			"type": "text",
 			"text": "**🟡 Handout**",
 			"x": 2760,
@@ -2104,7 +2095,7 @@
 			"height": 46
 		},
 		{
-			"id": "f219",
+			"id": "f218",
 			"type": "file",
 			"file": "08 Handouts/Handout 3 - Diário de pesquisa.md",
 			"x": 2760,
@@ -2114,7 +2105,7 @@
 			"color": "3"
 		},
 		{
-			"id": "t220",
+			"id": "t219",
 			"type": "text",
 			"text": "**🟢 Locais**",
 			"x": 2760,
@@ -2123,7 +2114,7 @@
 			"height": 46
 		},
 		{
-			"id": "f221",
+			"id": "f220",
 			"type": "file",
 			"file": "03 Regiões/Poço velho.md",
 			"x": 2760,
@@ -2133,7 +2124,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f222",
+			"id": "f221",
 			"type": "file",
 			"file": "03 Regiões/Estufa e Jardim Sagrado.md",
 			"x": 2760,
@@ -2143,7 +2134,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f223",
+			"id": "f222",
 			"type": "file",
 			"file": "03 Regiões/Túneis da Estação.md",
 			"x": 2760,
@@ -2153,7 +2144,7 @@
 			"color": "4"
 		},
 		{
-			"id": "t224",
+			"id": "t223",
 			"type": "text",
 			"text": "**🟣 Ameaças**",
 			"x": 2760,
@@ -2162,7 +2153,7 @@
 			"height": 46
 		},
 		{
-			"id": "f225",
+			"id": "f224",
 			"type": "file",
 			"file": "05 Ameaças/Brotos.md",
 			"x": 2760,
@@ -2172,7 +2163,7 @@
 			"color": "6"
 		},
 		{
-			"id": "t226",
+			"id": "t225",
 			"type": "text",
 			"text": "**🔵 Personagens**",
 			"x": 2760,
@@ -2181,7 +2172,7 @@
 			"height": 46
 		},
 		{
-			"id": "f227",
+			"id": "f226",
 			"type": "file",
 			"file": "04 NPCs/Davi.md",
 			"x": 2760,
@@ -2191,7 +2182,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f228",
+			"id": "f227",
 			"type": "file",
 			"file": "04 NPCs/Dra. Marta.md",
 			"x": 2760,
@@ -2201,7 +2192,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f230",
+			"id": "f229",
 			"type": "file",
 			"file": "02 Cenas/Cena 5 - O Coração das Flores.md",
 			"x": 3260,
@@ -2211,7 +2202,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t231",
+			"id": "t230",
 			"type": "text",
 			"text": "**🔴 Desafio**",
 			"x": 3260,
@@ -2220,7 +2211,7 @@
 			"height": 46
 		},
 		{
-			"id": "f232",
+			"id": "f231",
 			"type": "file",
 			"file": "07 Desafios/D6 - O coração das flores.md",
 			"x": 3260,
@@ -2230,7 +2221,7 @@
 			"color": "1"
 		},
 		{
-			"id": "t233",
+			"id": "t232",
 			"type": "text",
 			"text": "**🟢 Local**",
 			"x": 3260,
@@ -2239,7 +2230,7 @@
 			"height": 46
 		},
 		{
-			"id": "f234",
+			"id": "f233",
 			"type": "file",
 			"file": "03 Regiões/Covil da Senhora.md",
 			"x": 3260,
@@ -2249,7 +2240,7 @@
 			"color": "4"
 		},
 		{
-			"id": "t235",
+			"id": "t234",
 			"type": "text",
 			"text": "**🟣 Ameaça**",
 			"x": 3260,
@@ -2258,7 +2249,7 @@
 			"height": 46
 		},
 		{
-			"id": "f236",
+			"id": "f235",
 			"type": "file",
 			"file": "05 Ameaças/Senhora das Hortênsias.md",
 			"x": 3260,
@@ -2268,7 +2259,7 @@
 			"color": "6"
 		},
 		{
-			"id": "t237",
+			"id": "t236",
 			"type": "text",
 			"text": "**🔵 NPCs**",
 			"x": 3260,
@@ -2277,7 +2268,7 @@
 			"height": 46
 		},
 		{
-			"id": "f238",
+			"id": "f237",
 			"type": "file",
 			"file": "04 NPCs/Madre Celina.md",
 			"x": 3260,
@@ -2287,7 +2278,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f240",
+			"id": "f239",
 			"type": "file",
 			"file": "02 Cenas/Desfechos.md",
 			"x": 3760,
@@ -2297,7 +2288,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t241",
+			"id": "t240",
 			"type": "text",
 			"text": "**🔵 NPCs**",
 			"x": 3760,
@@ -2306,7 +2297,7 @@
 			"height": 46
 		},
 		{
-			"id": "f242",
+			"id": "f241",
 			"type": "file",
 			"file": "04 NPCs/Augusto Brandão.md",
 			"x": 3760,
@@ -2316,7 +2307,7 @@
 			"color": "5"
 		},
 		{
-			"id": "t243",
+			"id": "t242",
 			"type": "text",
 			"text": "**🟢 Local**",
 			"x": 3760,
@@ -2325,7 +2316,7 @@
 			"height": 46
 		},
 		{
-			"id": "f244",
+			"id": "f243",
 			"type": "file",
 			"file": "03 Regiões/Várzea.md",
 			"x": 3760,
@@ -2335,7 +2326,7 @@
 			"color": "4"
 		},
 		{
-			"id": "f246",
+			"id": "f245",
 			"type": "file",
 			"file": "02 Cenas/Gancho da campanha.md",
 			"x": 4260,
@@ -2345,7 +2336,7 @@
 			"color": "2"
 		},
 		{
-			"id": "t247",
+			"id": "t246",
 			"type": "text",
 			"text": "**🔵 Fios para a campanha**",
 			"x": 4260,
@@ -2354,7 +2345,7 @@
 			"height": 46
 		},
 		{
-			"id": "f248",
+			"id": "f247",
 			"type": "file",
 			"file": "04 NPCs/Davi.md",
 			"x": 4260,
@@ -2364,7 +2355,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f249",
+			"id": "f248",
 			"type": "file",
 			"file": "04 NPCs/Dr. Henrique Sá.md",
 			"x": 4260,
@@ -2374,7 +2365,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f250",
+			"id": "f249",
 			"type": "file",
 			"file": "04 NPCs/Dra. Marta.md",
 			"x": 4260,
@@ -2384,7 +2375,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f251",
+			"id": "f250",
 			"type": "file",
 			"file": "04 NPCs/Nonato do Rádio.md",
 			"x": 4260,
@@ -2394,7 +2385,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f252",
+			"id": "f251",
 			"type": "file",
 			"file": "04 NPCs/Seu Abílio e Dona Zuleica.md",
 			"x": 4260,
@@ -2404,7 +2395,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f253",
+			"id": "f252",
 			"type": "file",
 			"file": "04 NPCs/Família Rossi.md",
 			"x": 4260,
@@ -2414,7 +2405,7 @@
 			"color": "5"
 		},
 		{
-			"id": "f254",
+			"id": "f253",
 			"type": "file",
 			"file": "06 Jogadores/Luma.md",
 			"x": 4260,
@@ -2426,129 +2417,129 @@
 	],
 	"edges": [
 		{
-			"id": "e105",
+			"id": "e104",
 			"fromNode": "t003",
 			"fromSide": "right",
-			"toNode": "t008",
+			"toNode": "t007",
+			"toSide": "left",
+			"toEnd": "arrow",
+			"color": "2"
+		},
+		{
+			"id": "e105",
+			"fromNode": "t007",
+			"fromSide": "right",
+			"toNode": "t014",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
 			"id": "e106",
-			"fromNode": "t008",
+			"fromNode": "t014",
 			"fromSide": "right",
-			"toNode": "t015",
+			"toNode": "t040",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
 			"id": "e107",
-			"fromNode": "t015",
+			"fromNode": "t040",
 			"fromSide": "right",
-			"toNode": "t041",
+			"toNode": "t048",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
 			"id": "e108",
-			"fromNode": "t041",
+			"fromNode": "t048",
 			"fromSide": "right",
-			"toNode": "t049",
+			"toNode": "t084",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
 			"id": "e109",
-			"fromNode": "t049",
+			"fromNode": "t084",
 			"fromSide": "right",
-			"toNode": "t085",
+			"toNode": "t091",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
 			"id": "e110",
-			"fromNode": "t085",
+			"fromNode": "t091",
 			"fromSide": "right",
-			"toNode": "t092",
+			"toNode": "t100",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
-			"id": "e111",
-			"fromNode": "t092",
+			"id": "e255",
+			"fromNode": "f113",
 			"fromSide": "right",
-			"toNode": "t101",
+			"toNode": "f123",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
 			"id": "e256",
-			"fromNode": "f114",
+			"fromNode": "f123",
 			"fromSide": "right",
-			"toNode": "f124",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "2"
-		},
-		{
-			"id": "e257",
-			"fromNode": "f124",
-			"fromSide": "right",
-			"toNode": "f141",
+			"toNode": "f140",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"label": "depois do D1",
 			"color": "2"
 		},
 		{
-			"id": "e258",
-			"fromNode": "f141",
+			"id": "e257",
+			"fromNode": "f140",
 			"fromSide": "right",
-			"toNode": "f196",
+			"toNode": "f195",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"label": "Relógio na casa 6",
 			"color": "2"
 		},
 		{
-			"id": "e259",
-			"fromNode": "f196",
+			"id": "e258",
+			"fromNode": "f195",
 			"fromSide": "right",
-			"toNode": "f215",
+			"toNode": "f214",
+			"toSide": "left",
+			"toEnd": "arrow",
+			"color": "2"
+		},
+		{
+			"id": "e259",
+			"fromNode": "f214",
+			"fromSide": "right",
+			"toNode": "f229",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
 			"id": "e260",
-			"fromNode": "f215",
+			"fromNode": "f229",
 			"fromSide": "right",
-			"toNode": "f230",
+			"toNode": "f239",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
 		},
 		{
 			"id": "e261",
-			"fromNode": "f230",
+			"fromNode": "f239",
 			"fromSide": "right",
-			"toNode": "f240",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"color": "2"
-		},
-		{
-			"id": "e262",
-			"fromNode": "f240",
-			"fromSide": "right",
-			"toNode": "f246",
+			"toNode": "f245",
 			"toSide": "left",
 			"toEnd": "arrow",
 			"color": "2"
